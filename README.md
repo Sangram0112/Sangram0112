@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Sangram 👋
 
-<!--
-**Sangram0112/Sangram0112** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Python Developer | Data Analytics & AI Applications**
 
-Here are some ideas to get you started:
+I build practical software projects, from data quality workflows and analytics reports to desktop applications with AI features.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+- [Payment Transaction Data Quality and Analytics](https://github.com/Sangram0112/payment-transaction-mini-project) — an end-to-end Python workflow for profiling, cleaning, validation, KPI analysis, anomaly review, and reporting on a synthetic payment dataset.
+- [Claude Interview Assistant](https://github.com/Sangram0112/claude-interview-assistant) — a Python and PySide6 desktop app for interview practice and consent-based interview support.
+
+## Focus areas
+
+Python · Data analysis · Data quality · Reporting · Desktop applications · AI integrations
+
+## Find me
+
+- [GitHub repositories](https://github.com/Sangram0112?tab=repositories)
